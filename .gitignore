@@ -1,0 +1,11 @@
+# Αρχεία μόνο για τον υπολογιστή — δεν ανεβαίνουν στο GitHub
+_backup/
+admin.html
+assets/editor.js
+assets/gen.js
+content/
+serve.ps1
+*.bat
+README.txt
+Thumbs.db
+desktop.ini
